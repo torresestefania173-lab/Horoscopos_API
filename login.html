@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+    <!--Configuracion interna de la pagina-->
+<head>
+    <meta charset="UTF-8">
+     <!--Hace que la pagina sea responsiva y se adapte a varios tipos de pantallas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Conexion con los estilos de Bootstrap-->
+    <link rel="stylesheet" href="./BS/css/bootstrap.min.css">
+    <title>Login Horóscopos</title>
+</head>
+<!--Cuerpo visible del fondo claro y su centrado vertical y horizontal-->
+<body class="bg-light d-flex align-items-center justify-content-center vh-100">
+
+    <!--Tarjeta sombreada-->
+    <div class="card shadow p-4" style="width: 22rem;">
+        <h3 class="text-center mb-3">Inicio de Sesión</h3>
+
+        <!--Formulario-->
+        <form id="loginForm">
+            <div class="mb-3">
+                <!--Etiqueta del usuario-->
+                <label class="form-label">Usuario</label>
+                <!--Campo de texto obligatorio-->
+                <input type="text" id="usuario" class="form-control" required>
+            </div>
+
+            <!--Etiqueta de contraseña-->
+            <div class="mb-3">
+                <label class="form-label">Contraseña</label>
+                <!--Campo tipo password obligatorio-->
+                <input type="password" id="clave" class="form-control" required>
+            </div>
+
+            <!--Botton que envia el formulario-->
+            <button type="submit" class="btn btn-primary w-100">Ingresar</button>
+        </form>
+
+        <!--Parrafo vacio donde JavaScript muestra mensajes de error si falla algo-->
+        <p id="mensaje" class="text-center mt-3 text-danger"></p>
+    </div>
+
+    <script src="./JS/sesion.js"></script>
+</body>
+</html>
